@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>El Buen Vino</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="/static/popup.js" defer></script>
+</head>
+<body>
+    <header id="inicio">
+        <nav aria-label="Navegación principal">
+            <a href="#inicio">Inicio</a>
+            <a href="#informacion">Información</a>
+            <a href="#comprar">Comprar</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+    <main>
+        <div class="encabezado">El que un buen vino bebe, a beberlo vuelve</div>
+        <section id="informacion" aria-labelledby="casa">
+            <div class="izquierda">
+                <h1 id="casa"><span>Casa</span><br>Amarela</h1>
+                <p>La Quinta da Casa Amarela continúa la tradición vitivinícola del Douro. Sus viñedos crecen en terrazas sostenidas por muros de piedra, donde se cultivan variedades como touriga nacional, touriga franca y tinta roriz.</p>
+                <a class="boton" href="#comprar">Ver catálogo</a>
+            </div>
+            <div class="derecha"></div>
+        </section>
+        <section id="comprar" aria-labelledby="catalog-title">
+            <h2 id="catalog-title">Catálogo</h2>
+            <p id="catalog-status" role="status">Cargando vinos…</p>
+            <div id="catalog"></div>
+        </section>
+    </main>
+    <footer id="contacto">
+        <p>El Buen Vino · Proyecto de portafolio</p>
+        <p>Los pedidos son de demostración y no generan cobros ni envíos.</p>
+    </footer>
+    <dialog id="order-dialog" aria-labelledby="order-title">
+        <h2 id="order-title">Pedido de demostración</h2>
+        <p id="selected-wine"></p>
+        <form>
+            <label for="quantity">Cantidad</label>
+            <input id="quantity" type="number" min="1" max="12" step="1" value="1" required>
+            <p id="total"></p>
+            <button id="submit-order" type="submit">Registrar pedido</button>
+            <button id="close-order" type="button">Cerrar</button>
+            <p id="order-status" role="status"></p>
+        </form>
+    </dialog>
+</body>
+</html>
