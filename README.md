@@ -1,4 +1,6 @@
-# El Buen Vino
+# Cepa Cero
+
+Cepa Cero is an Ecuador-inspired wine storefront where visitors can browse a catalog and place demo orders. Built with Python, FastAPI, and SQLite, it validates orders, calculates totals, and saves them without collecting payment data. Tests cover validation, persistence, and duplicate prevention.
 
 A Spanish-language wine storefront and a Python portfolio project. Browse three wines, select a quantity, and submit a demonstration order. The original storefront photos and monochrome layout inform the interface. Sample prices are in USD. The application does not collect payment or contact details.
 
