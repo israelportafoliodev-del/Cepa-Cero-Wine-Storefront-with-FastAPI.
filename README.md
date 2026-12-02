@@ -4,6 +4,16 @@ Cepa Cero is an Ecuador-inspired wine storefront where visitors can browse a cat
 
 A Spanish-language wine storefront and a Python portfolio project. Browse three wines, select a quantity, and submit a demonstration order. The original storefront photos and monochrome layout inform the interface. Sample prices are in USD. The application does not collect payment or contact details.
 
+## Screenshots
+
+### Wine catalog
+
+![Wine catalog with prices and purchase buttons](docs/screenshots/catalog.png)
+
+### Demo order confirmation
+
+![Demo order with a confirmed total and reference](docs/screenshots/order-confirmation.png)
+
 ## Run locally
 
 Use Python 3.12. Node.js is optional and used only for the JavaScript syntax check.

@@ -58,7 +58,7 @@ def create_app(database: Path | None = None) -> FastAPI:
             """)
         yield
 
-    app = FastAPI(title="El Buen Vino", lifespan=lifespan, docs_url=None, redoc_url=None)
+    app = FastAPI(title="Cepa Cero", lifespan=lifespan, docs_url=None, redoc_url=None)
     app.mount("/static", StaticFiles(directory=ROOT / "static"), name="static")
 
     @app.middleware("http")
